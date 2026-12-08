@@ -10,6 +10,8 @@
 // projects via the <APP> / <STACK> placeholders; (5) plain, pasteable
 // language with a fixed ship order (types -> pure functions + tests ->
 // integration test) and an ambiguity rule (strictest reading, note it).
+// Every rule is checkable by running a command, not by taste — that is
+// what makes the formula pasteable verbatim.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
